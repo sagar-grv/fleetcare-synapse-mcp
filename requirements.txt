@@ -1,0 +1,10 @@
+# FleetCare / Synapse demo environment
+# Python 3.12+ required: synapse_auto_server.generated.py (intentionally unedited
+# Synapse Auto output) uses PEP 701 nested-quote f-strings, a syntax error on 3.10.
+# mcp 2.x renamed FastMCP -> MCPServer; this project targets the 1.x API.
+mcp<2
+fastapi
+uvicorn
+httpx
+requests
+pytest
