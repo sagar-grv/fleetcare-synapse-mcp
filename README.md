@@ -8,7 +8,7 @@ Track 1 (make an existing backend agent-ready). All data is synthetic.
 - `synapse_auto_server.py` is that file with small, listed edits (below). Synapse says generated files are ours to edit.
 - `agent.py` is an LLM agent (Groq, `openai/gpt-oss-120b`, free tier) that works only through the MCP server. It never touches the DB.
 - `run_demo.py` runs the three tasks against a fresh DB and asserts on the resulting DB state.
-- Demo video: 95 s screen recording of the real viewer UI with a synthetic demo voiceover (not a recording of the author). It shows (1) the no-model adapter demo, a rules script with no AI model, running through the guarded adapter, including two refused requests, and (2) three clearly labeled cards of the recorded real-model (Groq) results from the first submission, which were not re-run for the video. Link: https://github.com/sagar-grv/fleetcare-synapse-mcp/releases/download/demo-v1/2-fleetcare-terminal-demo.mp4
+- Demo video: 89 s illustrated replay with synthetic sample data and a synthetic voiceover (an illustrated replay, not a fresh recording of the app running). It shows the three tasks (alert triage, brake-pad reorder, morning summary) illustrated through the rules-based adapter with no AI model, the recorded real-model (Groq) results from the first submission (clearly labeled as not re-run), and the verification pass (35 tests passing, original app files byte-identical). Link: https://github.com/sagar-grv/fleetcare-synapse-mcp/releases/download/demo-v1/2-fleetcare-terminal-demo.mp4
 - `evidence/` has the full tool-call transcripts of the last run; `DEMO.md` renders them readably.
 
 ## Regenerate the MCP server
